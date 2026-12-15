@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://bt72nhdngp6yj"]
+
+[ext_resource type="Texture2D" uid="uid://dlaicayjvq3ex" path="res://assets/background-main.png" id="1_fsom3"]
+[ext_resource type="FontFile" uid="uid://cc1530arpu5bq" path="res://assets/Cinzel-VariableFont_wght.ttf" id="2_0ebjn"]
+
+[node name="MainMenu" type="Control" unique_id=749496620]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="." unique_id=1887160562]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_fsom3")
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=846002456]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -120.0
+offset_bottom = -120.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Content" type="VBoxContainer" parent="CenterContainer" unique_id=843224306]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="GameTitle" type="Label" parent="CenterContainer/Content" unique_id=15931310]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95686275, 0.76862746, 0.30588236, 1)
+theme_override_fonts/font = ExtResource("2_0ebjn")
+theme_override_font_sizes/font_size = 40
+text = "Spellcraft Academy"
+
+[node name="Subtitle" type="Label" parent="CenterContainer/Content" unique_id=927940679]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9647059, 0.9372549, 0.8862745, 1)
+theme_override_fonts/font = ExtResource("2_0ebjn")
+theme_override_font_sizes/font_size = 30
+text = "The First Word"
+horizontal_alignment = 1
+
+[node name="MenuButton" type="MenuButton" parent="CenterContainer/Content" unique_id=1922775887]
+layout_mode = 2
+
+[node name="StartButton" type="Button" parent="CenterContainer/Content/MenuButton" unique_id=1816128413]
+layout_mode = 0
+offset_left = 180.0
+offset_top = 103.0
+offset_right = 245.0
+offset_bottom = 139.0
+theme_override_colors/font_color = Color(0.95686275, 0.76862746, 0.30588236, 1)
+theme_override_fonts/font = ExtResource("2_0ebjn")
+theme_override_font_sizes/font_size = 20
+text = "Start"
+
+[node name="ContinueButton" type="Button" parent="CenterContainer/Content/MenuButton" unique_id=1643940912]
+layout_mode = 0
+offset_left = 164.0
+offset_top = 144.0
+offset_right = 277.0
+offset_bottom = 180.0
+theme_override_colors/font_color = Color(0.95686275, 0.76862746, 0.30588236, 1)
+theme_override_fonts/font = ExtResource("2_0ebjn")
+theme_override_font_sizes/font_size = 20
+text = "Continue"
+
+[node name="SettingsButton" type="Button" parent="CenterContainer/Content/MenuButton" unique_id=772811810]
+layout_mode = 0
+offset_left = 166.0
+offset_top = 191.0
+offset_right = 265.0
+offset_bottom = 227.0
+theme_override_colors/font_color = Color(0.95686275, 0.76862746, 0.30588236, 1)
+theme_override_fonts/font = ExtResource("2_0ebjn")
+theme_override_font_sizes/font_size = 20
+text = "Settings"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/Content/MenuButton" unique_id=1257263103]
+layout_mode = 0
+offset_left = 188.0
+offset_top = 257.0
+offset_right = 234.0
+offset_bottom = 288.0
+theme_override_colors/font_color = Color(0.95686275, 0.76862746, 0.30588236, 1)
+theme_override_fonts/font = ExtResource("2_0ebjn")
+theme_override_font_sizes/font_size = 20
+text = "Quit"

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bt72nhdngp6yj"]
 
-[ext_resource type="Texture2D" uid="uid://dlaicayjvq3ex" path="res://assets/background-main.png" id="1_fsom3"]
-[ext_resource type="FontFile" uid="uid://cc1530arpu5bq" path="res://assets/Cinzel-VariableFont_wght.ttf" id="2_0ebjn"]
+[ext_resource type="Texture2D" uid="uid://dlaicayjvq3ex" path="res://assets/backgrounds/background-main.png" id="1_fsom3"]
+[ext_resource type="FontFile" uid="uid://cc1530arpu5bq" path="res://assets/fonts/Cinzel-VariableFont_wght.ttf" id="2_0ebjn"]
 
 [node name="MainMenu" type="Control" unique_id=749496620]
 layout_mode = 3

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bt72nhdngp6yj"]
 
 [ext_resource type="Texture2D" uid="uid://dlaicayjvq3ex" path="res://assets/backgrounds/background-main.png" id="1_fsom3"]
+[ext_resource type="Script" uid="uid://b6w3p4rt23jts" path="res://scenes/main_menu/main_menu.gd" id="1_ob46e"]
 [ext_resource type="FontFile" uid="uid://cc1530arpu5bq" path="res://assets/fonts/Cinzel-VariableFont_wght.ttf" id="2_0ebjn"]
 
 [node name="MainMenu" type="Control" unique_id=749496620]
@@ -10,6 +11,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_ob46e")
 
 [node name="Background" type="TextureRect" parent="." unique_id=1887160562]
 layout_mode = 1

@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://d4m4xjksg3kmh"]
+
+[ext_resource type="Script" uid="uid://bwpv66tnjju67" path="res://story_dialogue.gd" id="1_d7aen"]
+[ext_resource type="Texture2D" uid="uid://b208sughk5gu" path="res://assets/ui/dialogue/DialogueBoxPaper.png" id="2_qd31j"]
+
+[node name="StoryDialogue" type="CanvasLayer" unique_id=79971383]
+script = ExtResource("1_d7aen")
+
+[node name="DialogueFrame" type="Control" parent="." unique_id=1518678844]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+size_flags_vertical = 8
+offset_transform_enabled = true
+
+[node name="Frame" type="TextureRect" parent="DialogueFrame" unique_id=368781286]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_qd31j")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="DialogueFrame" unique_id=1301652508]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 55
+theme_override_constants/margin_top = 45
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 20
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DialogueFrame/MarginContainer" unique_id=1033515594]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="DialogueFrame/MarginContainer/VBoxContainer" unique_id=686136227]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.07, 0.07, 0.07, 1)
+
+[node name="DialogueText" type="RichTextLabel" parent="DialogueFrame/MarginContainer/VBoxContainer" unique_id=1245685128]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.07058824, 0.07058824, 0.07058824, 1)
+
+[node name="ContinueLabel" type="Label" parent="DialogueFrame/MarginContainer/VBoxContainer" unique_id=635053367]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.07058824, 0.07058824, 0.07058824, 1)

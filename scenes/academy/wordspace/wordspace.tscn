@@ -1,7 +1,6 @@
 [gd_scene format=4 uid="uid://buik31437upfu"]
 
 [ext_resource type="Texture2D" uid="uid://d2a6pcrttonr7" path="res://assets/backgrounds/wordspace/Tileset-Terrain2.png" id="1_ekgwj"]
-[ext_resource type="Script" uid="uid://ba73uo4gb0sga" path="res://floating_letters.gd" id="1_p7kuq"]
 [ext_resource type="Script" uid="uid://b0uk7crafic3v" path="res://scenes/academy/wordspace/wordspace.gd" id="1_wcjlt"]
 [ext_resource type="Texture2D" uid="uid://cxool1crc4rbi" path="res://assets/backgrounds/wordspace/ancient_stone.png" id="2_00vg1"]
 [ext_resource type="PackedScene" uid="uid://lkt10jgcesm0" path="res://scenes/academy/wordspace/player_wisp.tscn" id="2_atgmg"]
@@ -1073,9 +1072,6 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 color = Color(0.025867663, 0.050710086, 0.14281745, 0.004999995)
-
-[node name="FloatingLetters" type="Node2D" parent="." unique_id=996908262]
-script = ExtResource("1_p7kuq")
 
 [node name="PlayerWisp" parent="." unique_id=2020453010 instance=ExtResource("2_atgmg")]
 position = Vector2(529, 306)

@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://btr32diepc8s5"]
+
+[ext_resource type="Script" uid="uid://exjcdqxbfqd5" path="res://scenes/lessons/svo_lesson.gd" id="1_05rtu"]
+[ext_resource type="Texture2D" uid="uid://tapt7kbcr3f0" path="res://assets/backgrounds/wordspace/sky_purple.png" id="2_aarbs"]
+
+[node name="SVOLesson" type="Node2D" unique_id=445681031]
+script = ExtResource("1_05rtu")
+
+[node name="SkyBackground" type="Sprite2D" parent="." unique_id=615895000]
+position = Vector2(-1.0000076, -6)
+scale = Vector2(1.876217, 1.3754423)
+texture = ExtResource("2_aarbs")
+
+[node name="Stars" type="Node2D" parent="." unique_id=1735860873]
+
+[node name="SentenceContainer" type="Node2D" parent="." unique_id=1407606249]
+
+[node name="Subject" type="Label" parent="SentenceContainer" unique_id=1554021634]
+offset_left = -220.0
+offset_right = -180.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 32
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Verb" type="Label" parent="SentenceContainer" unique_id=558148640]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 32
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Object" type="Label" parent="SentenceContainer" unique_id=980318348]
+offset_left = 220.0
+offset_right = 317.0
+offset_bottom = 45.0
+theme_override_font_sizes/font_size = 32
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SubjectDescription" type="Label" parent="SentenceContainer" unique_id=269371258]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="VerbDescription" type="Label" parent="SentenceContainer" unique_id=1299151416]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="ObjectDescription" type="Label" parent="SentenceContainer" unique_id=1376945384]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="StarEffect" type="Node2D" parent="." unique_id=28253624]
+position = Vector2(-2, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=520534572]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1465206119]
+
+[node name="InteractionUI" type="CanvasLayer" parent="." unique_id=1672752732]
+
+[node name="Panel" type="Panel" parent="InteractionUI" unique_id=1186356834]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -569.0
+offset_top = -323.0
+offset_right = -569.0
+offset_bottom = -323.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="InteractionUI/Panel" unique_id=2101516979]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Instruction" type="Label" parent="InteractionUI/Panel/VBoxContainer" unique_id=415747062]
+layout_mode = 2
+
+[node name="SentenceSlots" type="HBoxContainer" parent="InteractionUI/Panel/VBoxContainer" unique_id=1290337325]
+layout_mode = 2
+alignment = 1
+
+[node name="SubjectSlot" type="Button" parent="InteractionUI/Panel/VBoxContainer/SentenceSlots" unique_id=299111811]
+layout_mode = 2
+
+[node name="VerbSlot" type="Button" parent="InteractionUI/Panel/VBoxContainer/SentenceSlots" unique_id=480341348]
+layout_mode = 2
+
+[node name="ObjectSlot" type="Button" parent="InteractionUI/Panel/VBoxContainer/SentenceSlots" unique_id=2053795448]
+layout_mode = 2
+
+[node name="WordOptions" type="HBoxContainer" parent="InteractionUI/Panel/VBoxContainer" unique_id=192720024]
+layout_mode = 2
+alignment = 1
+
+[node name="CheckButton" type="Button" parent="InteractionUI/Panel/VBoxContainer" unique_id=462415885]
+layout_mode = 2
+
+[node name="Feedback" type="Label" parent="InteractionUI/Panel/VBoxContainer" unique_id=2090980617]
+layout_mode = 2

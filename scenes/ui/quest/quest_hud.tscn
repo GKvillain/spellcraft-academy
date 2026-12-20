@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://ellqshw231q3"]
+
+[ext_resource type="Script" uid="uid://ca45gya60jhnc" path="res://scenes/ui/quest/quest_hud.gd" id="1_ctmf0"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ctmf0"]
+
+[node name="QuestHUD" type="CanvasLayer" unique_id=247098139]
+script = ExtResource("1_ctmf0")
+
+[node name="QuestPanel" type="PanelContainer" parent="." unique_id=392247003]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -260.0
+offset_bottom = 162.0
+grow_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_ctmf0")
+
+[node name="MarginContainer" type="MarginContainer" parent="QuestPanel" unique_id=375704471]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="QuestPanel/MarginContainer" unique_id=523982977]
+layout_mode = 2
+
+[node name="HeaderLabel" type="Label" parent="QuestPanel/MarginContainer/VBoxContainer" unique_id=1155564862]
+layout_mode = 2
+
+[node name="QuestName" type="Label" parent="QuestPanel/MarginContainer/VBoxContainer" unique_id=76126260]
+layout_mode = 2
+
+[node name="DescriptionLabel" type="Label" parent="QuestPanel/MarginContainer/VBoxContainer" unique_id=376510719]
+layout_mode = 2
+
+[node name="HSeparator" type="Label" parent="QuestPanel/MarginContainer/VBoxContainer" unique_id=1793002390]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="QuestPanel/MarginContainer/VBoxContainer" unique_id=1471279967]
+layout_mode = 2
+
+[node name="ObjectiveLabel" type="Label" parent="QuestPanel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1117817328]
+layout_mode = 2
+
+[node name="ProgressLabel" type="Label" parent="QuestPanel/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1178137598]
+layout_mode = 2

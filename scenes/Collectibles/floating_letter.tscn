@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bsvoxoamrghwy"]
+
+[ext_resource type="Script" uid="uid://direxb82uhr5j" path="res://scenes/Collectibles/floating_letter.gd" id="1_6o7pc"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wcjlt"]
+radius = 26.019224
+
+[node name="FloatingLetter" type="Area2D" unique_id=1573584678]
+script = ExtResource("1_6o7pc")
+
+[node name="Label" type="Label" parent="." unique_id=2034202538]
+custom_minimum_size = Vector2(48, 48)
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 32
+text = "I"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=460956216]
+position = Vector2(21, 15)
+shape = SubResource("CircleShape2D_wcjlt")

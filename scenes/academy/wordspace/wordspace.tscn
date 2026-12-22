@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://b0uk7crafic3v" path="res://scenes/academy/wordspace/wordspace.gd" id="1_wcjlt"]
 [ext_resource type="Texture2D" uid="uid://cxool1crc4rbi" path="res://assets/backgrounds/wordspace/ancient_stone.png" id="2_00vg1"]
 [ext_resource type="PackedScene" uid="uid://lkt10jgcesm0" path="res://scenes/academy/wordspace/player_wisp.tscn" id="2_atgmg"]
-[ext_resource type="PackedScene" uid="uid://d4m4xjksg3kmh" path="res://scenes/dialogue/story_dialogue.tscn" id="6_07dir"]
+[ext_resource type="PackedScene" uid="uid://d4m4xjksg3kmh" path="res://scenes/dialogue/story/story_dialogue.tscn" id="6_07dir"]
 [ext_resource type="PackedScene" uid="uid://bsvoxoamrghwy" path="res://scenes/Collectibles/floating_letter.tscn" id="6_hroka"]
 [ext_resource type="PackedScene" uid="uid://ellqshw231q3" path="res://scenes/ui/quest/quest_hud.tscn" id="7_hroka"]
 [ext_resource type="Texture2D" uid="uid://ddaish6xum7sa" path="res://assets/backgrounds/wordspace/word-crystal1.png" id="8_v4e0x"]

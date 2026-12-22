@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d4m4xjksg3kmh"]
 
-[ext_resource type="Script" uid="uid://bwpv66tnjju67" path="res://scenes/dialogue/story_dialogue.gd" id="1_d7aen"]
+[ext_resource type="Script" uid="uid://bwpv66tnjju67" path="res://scenes/dialogue/story/story_dialogue.gd" id="1_d7aen"]
 [ext_resource type="Texture2D" uid="uid://b208sughk5gu" path="res://assets/ui/dialogue/DialogueBoxPaper.png" id="2_qd31j"]
 
 [node name="StoryDialogue" type="CanvasLayer" unique_id=79971383]

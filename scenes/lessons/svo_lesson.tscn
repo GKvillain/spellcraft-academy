@@ -101,6 +101,7 @@ alignment = 1
 
 [node name="CheckButton" type="Button" parent="InteractionUI/Panel/VBoxContainer" unique_id=462415885]
 layout_mode = 2
+text = "ตกลง"
 
 [node name="Feedback" type="Label" parent="InteractionUI/Panel/VBoxContainer" unique_id=2090980617]
 layout_mode = 2

@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://flaoqc017s6j"]
+
+[ext_resource type="Script" uid="uid://4rj86xwwqlkc" path="res://scenes/dialogue/character/character_dialogue.gd" id="1_hs7ya"]
+[ext_resource type="Texture2D" uid="uid://b208sughk5gu" path="res://assets/ui/dialogue/DialogueBoxPaper.png" id="2_hrnjq"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jx1na"]
+
+[node name="TalkUI" type="CanvasLayer" unique_id=1372663309]
+script = ExtResource("1_hs7ya")
+
+[node name="DialogueFrame" type="Panel" parent="." unique_id=76162039]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -150.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxEmpty_jx1na")
+
+[node name="Frame" type="TextureRect" parent="DialogueFrame" unique_id=1820360629]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -26.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_hrnjq")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="DialogueFrame" unique_id=352945865]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = -59.0
+offset_right = 48.0
+offset_bottom = 49.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="DialogueFrame/MarginContainer" unique_id=32320965]
+layout_mode = 2
+
+[node name="CharacterImage" type="TextureRect" parent="DialogueFrame/MarginContainer/HBoxContainer" unique_id=776192948]
+custom_minimum_size = Vector2(90, 100)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="DialogueFrame/MarginContainer/HBoxContainer" unique_id=1922049543]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="DialogueFrame/MarginContainer/HBoxContainer/VBoxContainer" unique_id=553329561]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+vertical_alignment = 2
+
+[node name="DialogueText" type="RichTextLabel" parent="DialogueFrame/MarginContainer/HBoxContainer/VBoxContainer" unique_id=1997970862]
+custom_minimum_size = Vector2(500, 0)
+custom_maximum_size = Vector2(1000, -1)
+layout_mode = 2
+size_flags_vertical = 3

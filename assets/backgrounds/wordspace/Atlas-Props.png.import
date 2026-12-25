@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cxool1crc4rbi"
-path="res://.godot/imported/ancient_stone.png-573a40d52743e6afc15e1a1643306a0a.ctex"
+uid="uid://xvk41yi7gw8y"
+path="res://.godot/imported/Atlas-Props.png-aaccdff9c1149a7bd54107453df39230.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/backgrounds/wordspace/ancient_stone.png"
-dest_files=["res://.godot/imported/ancient_stone.png-573a40d52743e6afc15e1a1643306a0a.ctex"]
+source_file="res://assets/backgrounds/wordspace/Atlas-Props.png"
+dest_files=["res://.godot/imported/Atlas-Props.png-aaccdff9c1149a7bd54107453df39230.ctex"]
 
 [params]
 

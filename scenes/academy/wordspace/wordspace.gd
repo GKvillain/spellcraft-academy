@@ -2,19 +2,20 @@
 extends Node2D
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
-@onready var story_dialogue = $StoryDialogue
 @onready var letter_container: Node2D = $LetterContainer
 @onready var quest_hud = $QuestHUD
 @onready var fade_rect: ColorRect = $TransitionLayer/FadeRect
+const DIALOGUE_SCENE = preload("res://scenes/dialogue/character/character_dialogue.tscn")
 
-const LETTER_SCENE = preload("res://scenes/Collectibles/floating_letter.tscn")
+var story_dialogue: Node
+#const LETTER_SCENE = preload("res://scenes/Collectibles/floating_letter.tscn")
 var transition_started := false
-var letters = [
-	"I",
-	"F", "i", "n", "d",
-	"a",
-	"S", "t", "a", "r"
-]
+#var letters = [
+#	"I",
+#	"F", "i", "n", "d",
+#	"a",
+#	"S", "t", "a", "r"
+#]
 
 var spawn_area := Rect2(
 	Vector2(-1020, -460),
@@ -26,12 +27,18 @@ var spawn_area := Rect2(
 
 func _ready() -> void:
 	randomize()
+
+	# สร้าง Dialogue UI
+	story_dialogue = DIALOGUE_SCENE.instantiate()
+	add_child(story_dialogue)
+
+	# ตั้งค่าเริ่มต้น
 	fade_rect.modulate.a = 0.0
+
 	player_wisp.collection_updated.connect(
 		quest_hud.update_progress
 	)
 
-	# รับสัญญาณเมื่อเก็บตัวอักษรครบ
 	player_wisp.collection_completed.connect(
 		_on_collection_completed
 	)
@@ -85,19 +92,19 @@ func _on_dialogue_finished() -> void:
 		return
 
 	# กำหนดรายละเอียดเควส
-	quest_hud.set_quest(
-		"The First Word",
-		"ค้นหาตัวอักษรที่กระจัดกระจายอยู่ทั่ว Wordspace",
-		"รวบรวมตัวอักษร",
-		letters.size()
-	)
+	#quest_hud.set_quest(
+	#	"The First Word",
+	#	"ค้นหาตัวอักษรที่กระจัดกระจายอยู่ทั่ว Wordspace",
+	#	"รวบรวมตัวอักษร",
+	#	letters.size()
+	#)
 
 	# เปิดให้ผู้เล่นเคลื่อนที่และเก็บตัวอักษร
 	player_wisp.can_move = true
 	player_wisp.can_collect = true
 
 	# สร้างตัวอักษร
-	spawn_random_letters()
+	#spawn_random_letters()
 
 func start_svo_transition() -> void:
 
@@ -115,28 +122,28 @@ func start_svo_transition() -> void:
 	get_tree().change_scene_to_file(
         "res://scenes/lessons/svo_lesson.tscn"
 	)
-
-func spawn_random_letters() -> void:
-
-	for letter in letters:
-		var new_letter = LETTER_SCENE.instantiate()
-
-		# กำหนดตัวอักษร
-		new_letter.setup(letter)
-
-		# สุ่มตำแหน่ง X และ Y
-		var random_position = Vector2(
-			randf_range(spawn_area.position.x, spawn_area.end.x),
-			randf_range(spawn_area.position.y, spawn_area.end.y)
-		)
-
-		# กำหนดตำแหน่งก่อนเพิ่มเข้า Scene Tree
-		new_letter.position = random_position
-
-		# ค่อยเพิ่ม Node เข้าไป
-		letter_container.add_child(new_letter)
-
-		print("Letter: ", letter, " Position: ", random_position)
+#
+#func spawn_random_letters() -> void:
+#
+#	for letter in letters:
+#		var new_letter = LETTER_SCENE.instantiate()
+#
+#		# กำหนดตัวอักษร
+#		new_letter.setup(letter)
+#
+#		# สุ่มตำแหน่ง X และ Y
+#		var random_position = Vector2(
+#			randf_range(spawn_area.position.x, spawn_area.end.x),
+#			randf_range(spawn_area.position.y, spawn_area.end.y)
+#		)
+#
+#		# กำหนดตำแหน่งก่อนเพิ่มเข้า Scene Tree
+#		new_letter.position = random_position
+#
+#		# ค่อยเพิ่ม Node เข้าไป
+#		letter_container.add_child(new_letter)
+#
+#		print("Letter: ", letter, " Position: ", random_position)
 
 
 func _on_collection_completed() -> void:

@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bukwwti0b3yh" path="res://assets/backgrounds/courtyard/fountain.png" id="2_65bum"]
 [ext_resource type="Texture2D" uid="uid://cpsxl0xx21rbq" path="res://assets/backgrounds/courtyard/Tileset_Road.png" id="2_m6b2d"]
 [ext_resource type="Texture2D" uid="uid://bve5308vevwws" path="res://assets/backgrounds/courtyard/Trees and Bushes/Atlas/Trees_Bushes.png" id="3_hpqc1"]
-[ext_resource type="PackedScene" uid="uid://dgjboqkwisuwo" path="res://scenes/academy/characters/Fmc/character_body_2d.tscn" id="5_2kgot"]
+[ext_resource type="PackedScene" uid="uid://dgjboqkwisuwo" path="res://scenes/academy/characters/player/player.tscn" id="5_2kgot"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_65bum"]
 texture = ExtResource("1_hvw11")
